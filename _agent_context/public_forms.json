@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "kunden",
+      "app_id": "6a06cdf9cb4a5d54d1430802",
+      "path": "/rest/apps/6a06cdf9cb4a5d54d1430802/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "ort",
+        "telefon",
+        "email",
+        "notizen_kunde"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kunden — Formular"
+    },
+    {
+      "entity": "mitarbeiter",
+      "app_id": "6a06ce00aaef6f28e024b880",
+      "path": "/rest/apps/6a06ce00aaef6f28e024b880/records",
+      "allowed_fields": [
+        "mitarbeiter_vorname",
+        "mitarbeiter_nachname",
+        "gewerk",
+        "stundensatz",
+        "telefon_mitarbeiter",
+        "email_mitarbeiter"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Mitarbeiter — Formular"
+    },
+    {
+      "entity": "material",
+      "app_id": "6a06ce00f2e82194690d6934",
+      "path": "/rest/apps/6a06ce00f2e82194690d6934/records",
+      "allowed_fields": [
+        "bezeichnung",
+        "einheit",
+        "preis_pro_einheit",
+        "notizen_material"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Material — Formular"
+    },
+    {
+      "entity": "auftraege",
+      "app_id": "6a06ce0131cbd4d17c36e7e1",
+      "path": "/rest/apps/6a06ce0131cbd4d17c36e7e1/records",
+      "allowed_fields": [
+        "auftragsnummer",
+        "auftragsdatum",
+        "status",
+        "beschreibung",
+        "arbeitsstunden",
+        "materialmenge",
+        "anfahrtspauschale",
+        "zusatzkosten",
+        "notizen_auftrag"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Aufträge — Formular"
+    }
+  ]
+}
